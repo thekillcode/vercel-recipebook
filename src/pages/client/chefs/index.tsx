@@ -92,7 +92,6 @@ const chefs = [
 ];
 
 const specialties = ["All", "Mexican Cuisine", "Italian Cuisine", "Asian Fusion", "Seafood", "Vegetarian", "BBQ"];
-const sortOptions = ["rating", "recipes", "followers", "newest"];
 
 const Chefs = () => {
   const [searchTerm, setSearchTerm] = useState('');

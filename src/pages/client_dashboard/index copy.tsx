@@ -13,4 +13,3 @@ export const ResetPasswordPage = lazy(() => import('./auth/ResetPassword'))
 
 
 export const HomePage = lazy(() => import('./home'))
-export const ContactPage = lazy(() => import('./contact'))

@@ -1,4 +1,4 @@
-import { AuthLayout, CategoriesPage, ChefsPage, ContactPage, ForgotPasswordPage, HomePage, LoginPage, MainLayout, OccasionsPage, RecipePage, RegisterPage, ResetPasswordPage } from "@/pages/client";
+import { AuthLayout, CategoriesPage, ChefsPage, ForgotPasswordPage, HomePage, LoginPage, MainLayout, OccasionsPage, RecipePage, RegisterPage, ResetPasswordPage } from "@/pages/client";
 import { useRoutes } from "react-router-dom"
 import { GuestRoute, ProtectedRoute } from "./wrappers";
 import { DashboardLayout, DashboardPage } from "@/pages/client_dashboard";
@@ -16,7 +16,6 @@ const Router = () => {
         { path:"chefs", element: <ChefsPage /> },
         { path:"categories", element: <CategoriesPage /> },
         { path:"occasions", element: <OccasionsPage /> },
-        { path: 'contact', element: <ContactPage /> }
       ]
     },
     {
